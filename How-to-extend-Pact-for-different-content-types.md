@@ -6,7 +6,7 @@ eg. The existing Pact [JSON Differ](https://github.com/bethesque/pact-support/bl
 
 ## 2. Make a diff formatter
 
-This should accept the diff created by the differ, and turn it into a string in a human readable format.
+This should accept the diff created by the differ, and turn it into a string in a human readable format. Some examples are the [UnixDiffFormatter](https://github.com/bethesque/pact-support/blob/master/lib/pact/matchers/unix_diff_formatter.rb) and the [EmbeddedDiffFormatter](https://github.com/bethesque/pact-support/blob/master/lib/pact/matchers/embedded_diff_formatter.rb). For an example of how the diffs are represented, have a look at the [documentation](https://github.com/realestate-com-au/pact/blob/master/documentation/configuration.md#diff_formatter).
 
 ## 3. Configure the matching with the differ and formatter
 
