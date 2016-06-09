@@ -16,7 +16,6 @@ require 'pact/xml'
 
 Pact.configure do | config |
 
-    # Maybe do this automatically?
     config.register_body_differ /xml/, Pact::XML::Differ
     config.register_diff_formatter /xml/, Pact::XML::DiffFormatter
 
