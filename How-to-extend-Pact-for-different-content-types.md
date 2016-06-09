@@ -2,7 +2,7 @@
 
 This must return a structure representing the differences between the expected and the actual content.
 
-eg. The existing Pact (https://github.com/bethesque/pact-support/blob/master/lib/pact/shared/json_differ.rb)[JSON Differ] and the bare bones of the (https://github.com/bethesque/pact-xml/blob/master/lib/pact/xml/differ.rb)[XML Differ here]
+eg. The existing Pact [JSON Differ](https://github.com/bethesque/pact-support/blob/master/lib/pact/shared/json_differ.rb) and the bare bones of the [XML Differ here](https://github.com/bethesque/pact-xml/blob/master/lib/pact/xml/differ.rb)
 
 ## 2. Make a diff formatter
 
